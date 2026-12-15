@@ -1,10 +1,10 @@
-# XO WindowSetter
+# WindowSetter
 
 앱 창이 열릴 때 저장해 둔 위치, 크기, 최대화 상태를 복원하는 Windows 11(x64) 트레이 프로그램입니다.
 
 ## 다운로드
 
-[XO WindowSetter Setup.exe 내려받기](https://github.com/taeznet/WindowSetter/releases/latest/download/XO.WindowSetter-win-Setup.exe)
+[WindowSetter Setup.exe 내려받기](https://github.com/taeznet/WindowSetter/releases/latest/download/WindowSetter-win-Setup.exe)
 
 - 관리자 권한 없이 현재 사용자에게 설치됩니다.
 - 아직 코드 서명이 없어 SmartScreen 경고가 뜰 수 있습니다. **추가 정보 → 실행**을 누르세요.
